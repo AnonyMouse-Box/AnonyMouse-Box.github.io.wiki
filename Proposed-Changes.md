@@ -5,3 +5,4 @@
 4. Do some actual work on Bootstrap and SCSS to make those pages functional.
 5. Rework the blog so it has better buttons, and maybe a window of its own displaying the latest one.
 6. Set up some kind of search function? Possibly for use with the blog?
+7. Investigate search functions for the wiki. :P 
